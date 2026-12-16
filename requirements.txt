@@ -1,0 +1,6 @@
+streamlit
+sarvamai
+python-dotenv
+soundfile
+moviepy
+pydub
